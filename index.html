@@ -199,4 +199,4 @@ $('bk').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
 document.addEventListener('keydown',e=>{if(mode!=2||!y||!sb||$('rd').style.display=='none')return;const r=sb=='japanese';if(e.key=='ArrowRight'){sp+=r?-1:1;draw()}if(e.key=='ArrowLeft'){sp+=r?1:-1;draw()}});
 let tx=null;$('sp').addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
 $('sp').addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)<60)return;const r=sb=='japanese';sp+=(d<0)!==r?1:-1;draw()});
-</script></body></html>
+</script><script src="https://myouga3bon.github.io/site-list/g.js" defer></script></body></html>
